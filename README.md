@@ -1,2 +1,2 @@
 # EWC-MLLM
-Practice on EWC Full Parameter Finetuning MLLM with ms-swift Framework
+Practice on EWC Full Parameter Finetuning MLLMs with ms-swift Framework
